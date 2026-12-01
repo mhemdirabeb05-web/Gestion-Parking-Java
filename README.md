@@ -26,9 +26,6 @@ La présentation complète du projet est disponible sur Prezi :
 - `gestion` : gestion du parking.
 - `main` : classe principale de l'application.
 
-## Diagrammes UML
-
-Les diagrammes UML du projet seront disponibles dans le dossier `UML`.
 
 ## Auteur
 
